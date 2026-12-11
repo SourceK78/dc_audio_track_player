@@ -1,0 +1,22 @@
+# ビルド成果物 (配布はリリースページに添付する)
+*.o
+gdplayer.elf
+gdplayer-debug.elf
+gdplayer.bin
+gdplayer.cdi
+1ST_READ.BIN
+
+# 実機のログ (SD カードからコピーしたもの)
+*.log
+*.LOG
+
+# Claude Code の作業用設定
+.claude/
+
+# エディタ・OS が作るファイル
+.vscode/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
